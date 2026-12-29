@@ -8,6 +8,15 @@
      <!-- Esto es para que el css se vincule con el html -->
   </head>
   <body>
+
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Contactos</a></li>
+                <li><a href="tareas.html">Tareas</a></li>
+            </ul>
+        </nav>
+    </header>
     <main class="tarjeta">
         <!-- Despues del main viene el titulo "h1" -->
         <h1>Contactos</h1>
@@ -27,15 +36,6 @@
         <input id="buscar" type="search" placeholder="Buscar por nombre" aria-label="Buscar contactos por nombre">
         <p id="vacio">Todavía no hay contactos. Agrega el primero.</p>
         <ul id="lista"></ul> <!-- JavaScript la rellena con un <li> por contacto -->
-        <section class="tareas">
-            <h2>Tareas</h2>
-            <form id="formulario-tarea">
-                <input id="nombre-tarea" placeholder="Nueva tarea" required>
-                <button type="submit">Agregar tarea</button>
-            </form>
-            <p id="tareas-vacias">Todavía no hay tareas. Agrega la primera.</p>
-            <ul id="lista-tareas"></ul>
-        </section>
         <!-- Esto es para introducir un texto en la pagina -->
     </main>
         <script  src="app.js"></script> 

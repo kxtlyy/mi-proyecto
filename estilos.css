@@ -11,6 +11,54 @@ body{
 }
 /* Sirve para poner fondo en la pagina, tambien se pone el tipo de letra que se usara por toda la pagina. */
 
+header{
+    background-color:#2e86de;
+    color: white;
+    padding: 15px 0;
+    border-radius: 16px;
+    text-align:center;
+    font-family: "Arial Rounded MT Bold", "Trebuchet MS", sans-serif;
+    margin-bottom: 24px;
+}
+
+header h1 {
+    text-align: left;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 10px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+main{
+    padding: 20px;
+}
+
+section{
+    margin-bottom: 20px;
+}
+
+footer{
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+    position: fixed;
+    width: 100%;
+    bottom: 0;
+}
+
+
 .tarjeta {
     max-width: 480px;
     margin: 0 auto;
